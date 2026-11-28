@@ -49,6 +49,12 @@ We research what AI companion subscriptions actually cost in 2026 and which prem
 - [KI Freundin Apps 2026](https://ai-companion-guides.github.io/ki-freundin-apps-2026/)
 - [KI Chat für Erwachsene 2026](https://ai-companion-guides.github.io/ki-chat-fuer-erwachsene-2026/)
 
+## 🇪🇸 En español
+
+- [Novia IA 2026: las mejores apps](https://ai-companion-guides.github.io/novia-ia-apps-2026/)
+- [Porno IA: las mejores páginas (AI Companion Hub, 18+)](https://www.aisextinghub.com/es/porno-ia)
+- [Chat IA porno sin censura (AI Companion Hub, 18+)](https://www.aisextinghub.com/es/chat-ia-porno)
+
 ## 💶 Pricing research
 
 - [AI Girlfriend Pricing 2026](https://ai-companion-guides.github.io/ai-girlfriend-pricing/)
