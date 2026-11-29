@@ -75,6 +75,14 @@ We research what AI companion subscriptions actually cost in 2026 and which prem
 - [Anonymous AI Girlfriend Chat](https://ai-companion-guides.github.io/anonymous-ai-girlfriend-chat/)
 - [Private AI Companion Apps](https://ai-companion-guides.github.io/private-ai-companion-apps/)
 
+## 📰 Short reads on Telegraph
+
+- [Best AI Girlfriend Apps 2026: prices and free starts](https://telegra.ph/Best-AI-Girlfriend-Apps-2026-Prices-Free-Starts-and-What-Each-Is-Best-For-11-28)
+- [Janitor AI Alternatives 2026](https://telegra.ph/Janitor-AI-Alternatives-2026-Character-Chat-Without-Proxies-or-API-Keys-11-28)
+- [OurDream AI Promo Code 2026: the real discounts](https://telegra.ph/OurDream-AI-Promo-Code-2026-The-Real-Discounts-That-Work-11-29)
+- [KI Freundin und KI Chat 2026 (Deutsch)](https://telegra.ph/KI-Freundin-und-KI-Chat-2026-Die-besten-Apps-auf-Deutsch-11-28)
+- [Porno IA y chat IA sin censura 2026 (español)](https://telegra.ph/Porno-IA-y-chat-IA-sin-censura-2026-las-mejores-p%C3%A1ginas-en-espa%C3%B1ol-11-29)
+
 ## 🔞 18+ rankings on AI Companion Hub
 
 - [Best AI porn sites 2026 – ranked by price and limits](https://www.aisextinghub.com/best-ai-porn-sites)
