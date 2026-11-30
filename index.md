@@ -82,12 +82,17 @@ We research what AI companion subscriptions actually cost in 2026 and which prem
 - [OurDream AI Promo Code 2026: the real discounts](https://telegra.ph/OurDream-AI-Promo-Code-2026-The-Real-Discounts-That-Work-11-29)
 - [KI Freundin und KI Chat 2026 (Deutsch)](https://telegra.ph/KI-Freundin-und-KI-Chat-2026-Die-besten-Apps-auf-Deutsch-11-28)
 - [Porno IA y chat IA sin censura 2026 (español)](https://telegra.ph/Porno-IA-y-chat-IA-sin-censura-2026-las-mejores-p%C3%A1ginas-en-espa%C3%B1ol-11-29)
+- [AI Gay Porn 2026: the best AI boyfriend sites for gay men](https://telegra.ph/AI-Gay-Porn-in-2026-The-Best-AI-Boyfriend-Sites-for-Gay-Men-11-30)
+- [AI Hentai 2026: the best AI hentai generators and anime AI chat](https://telegra.ph/AI-Hentai-in-2026-The-Best-AI-Hentai-Generators-and-Anime-AI-Chat-11-30)
 
 ## 🔞 18+ rankings on AI Companion Hub
 
 - [Best AI porn sites 2026 – ranked by price and limits](https://www.aisextinghub.com/best-ai-porn-sites)
 - [Best AI porn video generators 2026 – tested with real clips](https://www.aisextinghub.com/ai-porn-video-generators)
 - [NSFW AI chat – the best AI sex chat sites and free messages](https://www.aisextinghub.com/nsfw-ai-chat)
+- [AI gay porn – ChatRoger vs OurDream for AI boyfriends](https://www.aisextinghub.com/ai-gay-porn)
+- [AI hentai – the best anime AI porn generators and hentai chat](https://www.aisextinghub.com/ai-hentai)
+- [AI porn image generator – six generators, cost per image](https://www.aisextinghub.com/ai-porn-image-generator)
 - [AI girlfriend creator – six builders compared](https://www.aisextinghub.com/ai-girlfriend-creator)
 - [Janitor AI alternatives – no proxy, no API key](https://www.aisextinghub.com/blog/janitor-ai-alternatives)
 - [Character AI alternatives that allow adult chat](https://www.aisextinghub.com/blog/character-ai-alternatives)
