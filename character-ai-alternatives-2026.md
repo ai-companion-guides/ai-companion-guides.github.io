@@ -25,3 +25,8 @@ Character AI added age verification in 2026, but verifying as an adult only unlo
 Character AI still wins on its free tier and community size. The alternatives cost money for full use but allow adult roleplay by design.
 
 ➡ Full comparison: [Character AI alternatives on AI Companion Hub](https://www.aisextinghub.com/blog/character-ai-alternatives) (18+).
+
+## 💡 Next Steps
+
+👉 **[Best AI porn sites, ranked (18+)](https://www.aisextinghub.com/best-ai-porn-sites)** — the nine adult AI sites worth paying for, re-checked monthly.
+

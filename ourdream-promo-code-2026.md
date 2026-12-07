@@ -22,3 +22,9 @@ Sale events such as Black Friday add extra bonus coins on yearly plans; the upgr
 **Cheapest way to pay:** yearly Premium at $119.88 (the cost of six monthly payments), ideally during a sale event.
 
 ➡ Details and FAQ: [OurDream promo code on AI Companion Hub](https://www.aisextinghub.com/blog/ourdream-ai-promo-code).
+
+## 💡 Next Steps
+
+👉 **[Best AI porn sites, ranked (18+)](https://www.aisextinghub.com/best-ai-porn-sites)** — the nine adult AI sites worth paying for, re-checked monthly.
+👉 **[OurDream AI video samples (18+)](https://www.aisextinghub.com/ai-porn-videos/ourdream)** — 37 real clips to judge the output before you pay.
+

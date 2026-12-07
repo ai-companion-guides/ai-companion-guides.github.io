@@ -24,3 +24,8 @@ Replika restricted adult roleplay in 2023 and starts around $19.99/month; Kindro
 If you're happy with a safe-for-work companion, stay where you are. These are for adults who want more.
 
 ➡ Full guide: [Replika, Kindroid and Nomi alternatives on AI Companion Hub](https://www.aisextinghub.com/blog/replika-alternatives) (18+).
+
+## 💡 Next Steps
+
+👉 **[Best AI porn sites, ranked (18+)](https://www.aisextinghub.com/best-ai-porn-sites)** — the nine adult AI sites worth paying for, re-checked monthly.
+

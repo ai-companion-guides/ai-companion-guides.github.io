@@ -31,3 +31,8 @@ Janitor AI is a free front end for character chat, but good replies usually need
 Janitor AI is free to join and has a huge community library. The alternatives cost money for full use, but you skip the setup and the outages.
 
 ➡ Full comparison with prices and FAQ: [Janitor AI alternatives on AI Companion Hub](https://www.aisextinghub.com/blog/janitor-ai-alternatives) (18+).
+
+## 💡 Next Steps
+
+👉 **[Best AI porn sites, ranked (18+)](https://www.aisextinghub.com/best-ai-porn-sites)** — the nine adult AI sites worth paying for, re-checked monthly.
+
