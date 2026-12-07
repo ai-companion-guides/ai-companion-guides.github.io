@@ -58,3 +58,9 @@ A: Subscriptions are nearly identical (~$10/mo yearly). For heavy media use AiAl
 
 **Q: Can I try both without paying?**
 A: Yes, both have free accounts with no credit card. Paid plans unlock media generation.
+
+## 💡 Next Steps
+
+👉 **[Best AI porn sites, ranked (18+)](https://www.aisextinghub.com/best-ai-porn-sites)** — the nine adult AI sites worth paying for, re-checked monthly.
+👉 **[OurDream AI video samples (18+)](https://www.aisextinghub.com/ai-porn-videos/ourdream)** — 37 real clips to judge the output before you pay.
+

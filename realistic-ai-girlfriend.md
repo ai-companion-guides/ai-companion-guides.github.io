@@ -79,6 +79,8 @@ When combined, these create an AI girlfriend that genuinely feels alive.
 
 ## 💡 Next Steps
 
+👉 **[Best AI porn sites, ranked (18+)](https://www.aisextinghub.com/best-ai-porn-sites)** — the nine adult AI sites worth paying for, re-checked monthly.
+
 Want to compare realism, pricing, and memory across 15+ platforms?  
 👉 **[Best AI Girlfriend Apps 2026](https://www.aisextinghub.com/blog/best-ai-girlfriend-apps-2026)**  
 

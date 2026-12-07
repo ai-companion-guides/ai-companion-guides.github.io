@@ -28,3 +28,8 @@ SpicyChat's free tier is generous on messages, but its free memory covers roughl
 If the free SpicyChat tier works for you, there's no need to switch. These are for people ready to pay for depth.
 
 ➡ Full guide: [SpicyChat alternatives on AI Companion Hub](https://www.aisextinghub.com/blog/spicychat-alternatives) (18+).
+
+## 💡 Next Steps
+
+👉 **[Best AI porn sites, ranked (18+)](https://www.aisextinghub.com/best-ai-porn-sites)** — the nine adult AI sites worth paying for, re-checked monthly.
+

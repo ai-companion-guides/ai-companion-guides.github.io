@@ -23,3 +23,8 @@ Every paid plan includes unlimited chat messages, image and video generation, an
 **Is lifetime worth it?** Starter yearly is $118.80, so Starter Lifetime at $99.50 pays for itself in under a year.
 
 ➡ More Black Friday deals: [AI girlfriend deals on AI Companion Hub](https://www.aisextinghub.com/black-friday-ai-girlfriend-deals).
+
+## 💡 Next Steps
+
+👉 **[Best AI porn sites, ranked (18+)](https://www.aisextinghub.com/best-ai-porn-sites)** — the nine adult AI sites worth paying for, re-checked monthly.
+

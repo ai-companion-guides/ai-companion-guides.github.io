@@ -24,3 +24,8 @@ Promptchan charges gems for every image (more for higher quality, about 20 for a
 All three are for fictional adult characters only; real-person uploads aren't allowed.
 
 ➡ Full guide: [Promptchan and PornX alternatives on AI Companion Hub](https://www.aisextinghub.com/blog/promptchan-alternatives) (18+).
+
+## 💡 Next Steps
+
+👉 **[Best AI porn sites, ranked (18+)](https://www.aisextinghub.com/best-ai-porn-sites)** — the nine adult AI sites worth paying for, re-checked monthly.
+

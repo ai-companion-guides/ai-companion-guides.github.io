@@ -93,6 +93,9 @@ Choose **Yearly** if you:
 
 ## 💡 Next Steps
 
+👉 **[Best AI porn sites, ranked (18+)](https://www.aisextinghub.com/best-ai-porn-sites)** — the nine adult AI sites worth paying for, re-checked monthly.
+👉 **[OurDream AI video samples (18+)](https://www.aisextinghub.com/ai-porn-videos/ourdream)** — 37 real clips to judge the output before you pay.
+
 👉 **[Best AI Sexting Sites 2026](https://www.aisextinghub.com/ai-sexting)**
 
 Return to the **[GitHub homepage](https://ai-companion-guides.github.io/)** for more SFW AI companion guides.
