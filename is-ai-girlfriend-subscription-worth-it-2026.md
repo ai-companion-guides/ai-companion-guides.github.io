@@ -82,7 +82,7 @@ For occasional users, free tiers or short monthly trials are more practical.
 
 ➡ Which 18+ subscriptions are worth it: [best AI porn sites 2026](https://www.aisextinghub.com/best-ai-porn-sites).
 
-➡ Plan-by-plan prices: [GirlfriendGPT pricing](https://www.aisextinghub.com/blog/girlfriendgpt-pricing), [Xotic AI pricing](https://www.aisextinghub.com/blog/xotic-ai-pricing) and [Secrets.ai pricing](https://www.aisextinghub.com/blog/secrets-ai-pricing) (18+).
+➡ Plan-by-plan prices: [GirlfriendGPT pricing](https://www.aisextinghub.com/blog/girlfriendgpt-pricing), [Xotic AI pricing](https://www.aisextinghub.com/blog/xotic-ai-pricing), [Secrets.ai pricing](https://www.aisextinghub.com/blog/secrets-ai-pricing), [MyDreamCompanion pricing](https://www.aisextinghub.com/blog/mydreamcompanion-pricing) and the [Candy AI 70% discount](https://www.aisextinghub.com/blog/candy-ai-discount) (18+).
 
 ➡ Every app's current yearly discount, with the date each price was checked: [AI girlfriend deals](https://www.aisextinghub.com/deals) (18+).
 
