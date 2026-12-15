@@ -88,3 +88,7 @@ A: Candy AI at **$3.99/month** on the yearly plan ($47.88 billed once), with unl
 *Updated November 2026 · SFW research only*
 
 ➡ Adult-app prices side by side: [best AI porn sites](https://www.aisextinghub.com/best-ai-porn-sites) (18+).
+
+➡ Every app's current yearly discount, with the date each price was checked: [AI girlfriend deals](https://www.aisextinghub.com/deals) (18+).
+
+➡ Plan-by-plan prices: [GirlfriendGPT pricing](https://www.aisextinghub.com/blog/girlfriendgpt-pricing), [Xotic AI pricing](https://www.aisextinghub.com/blog/xotic-ai-pricing) and [Secrets.ai pricing](https://www.aisextinghub.com/blog/secrets-ai-pricing) (18+).
